@@ -3,8 +3,8 @@
 class Observer < Formula
   desc "Local OTLP gRPC telemetry debugger for AI agents"
   homepage "https://github.com/adamrecsko/homebrew-tap"
-  url "https://github.com/adamrecsko/homebrew-tap/releases/download/v0.3.0/observer-v0.3.0-aarch64-apple-darwin.tar.gz"
-  sha256 "636cf0a3ab3f9fd0b27d1e613c9f9478222787f6628f83b1835cd05577edf849"
+  url "https://github.com/adamrecsko/homebrew-tap/releases/download/v0.4.0/observer-v0.4.0-aarch64-apple-darwin.tar.gz"
+  sha256 "b32544dfc5c8d6ec144bd68a6ed9ff471d8b1f61fd4cd7bed002817faf32afc2"
   license "MIT"
 
   depends_on arch: :arm64
