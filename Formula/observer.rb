@@ -3,12 +3,13 @@
 class Observer < Formula
   desc "Local OTLP gRPC telemetry debugger for AI agents"
   homepage "https://github.com/adamrecsko/homebrew-tap"
-  url "https://github.com/adamrecsko/homebrew-tap/releases/download/v0.7.0/observer-v0.7.0-aarch64-apple-darwin.tar.gz"
-  sha256 "725d337004bb33109991cbcf0e47992f36bbed8c89145dba17417cd280da3acd"
+  url "https://github.com/adamrecsko/homebrew-tap/releases/download/v0.8.0/observer-v0.8.0-aarch64-apple-darwin.tar.gz"
+  sha256 "3bfc0eb40c1d4d4de334e5e812701f92d18896ffbccd2b740f2b12433c048bb7"
   license "MIT"
 
   depends_on arch: :arm64
-  depends_on :macos
+  # The app needs macOS 26.2 (Info.plist); Homebrew names only major versions.
+  depends_on macos: :tahoe
 
   def install
     # The tarball holds one folder, observer-vX.Y.Z/, and Homebrew has already
